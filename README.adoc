@@ -6,6 +6,8 @@
 
 = Docker Alpine Base
 
+‼️ *This project is deprecated and will be fully destroyed on 2027-02-05. Please use link:https://alchemists.io/projects/docker-alpine-ruby[Docker Alpine Ruby] instead which has everything (and more) that this project provides. Please update accordingly.* ‼️
+
 Provides a base link:https://www.alpinelinux.org[Alpine Linux] Docker image with a minimal set of
 tooling. Great for being used as a foundational image for building on top of, for example, the
 link:https://alchemists.io/projects/docker-alpine-ruby[Docker Alpine Ruby] image.
